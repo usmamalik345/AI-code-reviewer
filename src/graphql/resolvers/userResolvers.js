@@ -234,6 +234,9 @@ const resolvers = {
     createSubmission: async (parent, args, context) => {
       const { user_id, title, code, language } = args;
       const { pool, sql } = context;
+
+
+      
     
       try {
         const insertResult = await pool

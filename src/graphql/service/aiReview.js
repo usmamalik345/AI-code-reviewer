@@ -77,6 +77,8 @@ Respond ONLY in this JSON format (no extra text):
     if (error.response) {
       console.error('API Error Response:', error.response.data);
     }
+
+    
     
     throw new Error('AI review failed: ' + error.message);
   }
