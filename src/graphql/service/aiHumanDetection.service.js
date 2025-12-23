@@ -109,8 +109,6 @@ Respond ONLY in this JSON format:
 }
 
 
-
-
 /**
  * Advanced heuristic detection with line-by-line analysis
  */

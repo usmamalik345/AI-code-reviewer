@@ -10,7 +10,6 @@ module.exports = {
     ...(userResolvers.Mutation || {}),
     ...(aiHumanDetectionResolver.Mutation || {})
 
-    
   },
 
   User: userResolvers.User,

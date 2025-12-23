@@ -7,9 +7,6 @@ const aiHumanDetectionResolver = {
       const { submission_id } = args;
       const { pool, sql } = context;
 
-
-      
-
       try {
         const result = await pool
           .request()
