@@ -234,12 +234,15 @@ const resolvers = {
     createSubmission: async (parent, args, context) => {
       const { user_id, title, code, language } = args;
       const { pool, sql } = context;
+
+      
     
       try {
         const insertResult = await pool
           .request()
           .input('user_id', sql.Int, user_id)
           .input('title', sql.NVarChar, title)
+          
           .input('code', sql.NVarChar, code)
           .input('language', sql.NVarChar, language)
           .query(`
@@ -277,7 +280,9 @@ const resolvers = {
           .input('submission_id', sql.Int, submission_id)
           .input('review', sql.NVarChar, review)
           .input('rating', sql.Int, rating)
+
           .input('issues_found', sql.NVarChar, issues_found)
+
           .query(`
             INSERT INTO code_reviews (submission_id, review, rating, issues_found)
             OUTPUT INSERTED.*

@@ -73,6 +73,7 @@ Respond ONLY in this JSON format (no extra text):
   } catch (error) {
     console.error('❌ AI Review Error:', error.message);
     
+    
     // Detailed error logging
     if (error.response) {
       console.error('API Error Response:', error.response.data);
